@@ -20,12 +20,15 @@ Do not add dependencies or replace the stack unless asked.
 
 ## Skills and Docs
 
-Use relevant installed skills for framework-specific work.
+Project agent skills live in `.agents/skills/`. The lockfile `skills-lock.json` at the repo root records installed skills and their sources.
+
+Use relevant project skills for framework-specific work before improvising.
 
 For Next.js-specific uncertainty, prefer the installed docs in `node_modules/next/dist/docs/`.
 
 ## Project Map
 
+- `.agents/skills/`: project agent skills (see `skills-lock.json`)
 - `src/app/`: routes, layouts, and global styles
 - `src/components/`: reusable UI components
 - `src/lib/`: shared utilities and Supabase clients
